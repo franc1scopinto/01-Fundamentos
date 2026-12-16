@@ -1,0 +1,17 @@
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-Logica\TABUADA\bin\Debug\net11.0\TABUADA.exe
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-Logica\TABUADA\bin\Debug\net11.0\TABUADA.deps.json
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-Logica\TABUADA\bin\Debug\net11.0\TABUADA.runtimeconfig.json
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-Logica\TABUADA\bin\Debug\net11.0\TABUADA.runtimeconfig.dev.json
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-Logica\TABUADA\bin\Debug\net11.0\TABUADA.dll
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-Logica\TABUADA\bin\Debug\net11.0\TABUADA.pdb
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-Logica\TABUADA\obj\Debug\net11.0\TABUADA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-Logica\TABUADA\obj\Debug\net11.0\TABUADA.AssemblyInfoInputs.cache
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-Logica\TABUADA\obj\Debug\net11.0\TABUADA.AssemblyInfo.cs
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-Logica\TABUADA\obj\Debug\net11.0\TABUADA.csproj.CoreCompileInputs.cache
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-Logica\TABUADA\obj\Debug\net11.0\TABUADA.sourcelink.json
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-Logica\TABUADA\obj\Debug\net11.0\TABUADA.dll
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-Logica\TABUADA\obj\Debug\net11.0\refint\TABUADA.dll
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-Logica\TABUADA\obj\Debug\net11.0\TABUADA.pdb
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-Logica\TABUADA\obj\Debug\net11.0\TABUADA.genruntimeconfig.cache
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-Logica\TABUADA\obj\Debug\net11.0\ref\TABUADA.dll
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-Logica\TABUADA\obj\Debug\net11.0\TABUADA.csproj.Up2Date
