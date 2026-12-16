@@ -1,0 +1,17 @@
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\calculadora\bin\Debug\net11.0\calculadora.exe
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\calculadora\bin\Debug\net11.0\calculadora.deps.json
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\calculadora\bin\Debug\net11.0\calculadora.runtimeconfig.json
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\calculadora\bin\Debug\net11.0\calculadora.runtimeconfig.dev.json
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\calculadora\bin\Debug\net11.0\calculadora.dll
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\calculadora\bin\Debug\net11.0\calculadora.pdb
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\calculadora\obj\Debug\net11.0\calculadora.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\calculadora\obj\Debug\net11.0\calculadora.AssemblyInfoInputs.cache
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\calculadora\obj\Debug\net11.0\calculadora.AssemblyInfo.cs
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\calculadora\obj\Debug\net11.0\calculadora.csproj.CoreCompileInputs.cache
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\calculadora\obj\Debug\net11.0\calculadora.sourcelink.json
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\calculadora\obj\Debug\net11.0\calculadora.dll
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\calculadora\obj\Debug\net11.0\refint\calculadora.dll
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\calculadora\obj\Debug\net11.0\calculadora.pdb
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\calculadora\obj\Debug\net11.0\calculadora.genruntimeconfig.cache
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\calculadora\obj\Debug\net11.0\ref\calculadora.dll
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\calculadora\obj\Debug\net11.0\calculad.32F6ED5B.Up2Date
