@@ -1,0 +1,17 @@
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\PAROUIMPAR\bin\Debug\net11.0\PAROUIMPAR.exe
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\PAROUIMPAR\bin\Debug\net11.0\PAROUIMPAR.deps.json
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\PAROUIMPAR\bin\Debug\net11.0\PAROUIMPAR.runtimeconfig.json
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\PAROUIMPAR\bin\Debug\net11.0\PAROUIMPAR.runtimeconfig.dev.json
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\PAROUIMPAR\bin\Debug\net11.0\PAROUIMPAR.dll
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\PAROUIMPAR\bin\Debug\net11.0\PAROUIMPAR.pdb
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\PAROUIMPAR\obj\Debug\net11.0\PAROUIMPAR.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\PAROUIMPAR\obj\Debug\net11.0\PAROUIMPAR.AssemblyInfoInputs.cache
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\PAROUIMPAR\obj\Debug\net11.0\PAROUIMPAR.AssemblyInfo.cs
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\PAROUIMPAR\obj\Debug\net11.0\PAROUIMPAR.csproj.CoreCompileInputs.cache
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\PAROUIMPAR\obj\Debug\net11.0\PAROUIMPAR.sourcelink.json
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\PAROUIMPAR\obj\Debug\net11.0\PAROUIMPAR.dll
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\PAROUIMPAR\obj\Debug\net11.0\refint\PAROUIMPAR.dll
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\PAROUIMPAR\obj\Debug\net11.0\PAROUIMPAR.pdb
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\PAROUIMPAR\obj\Debug\net11.0\PAROUIMPAR.genruntimeconfig.cache
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\PAROUIMPAR\obj\Debug\net11.0\ref\PAROUIMPAR.dll
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\01-logica\PAROUIMPAR\obj\Debug\net11.0\PAROUIMPAR.csproj.Up2Date
