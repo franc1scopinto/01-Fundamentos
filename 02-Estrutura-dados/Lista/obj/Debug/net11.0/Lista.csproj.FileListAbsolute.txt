@@ -1,0 +1,17 @@
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\bin\Debug\net11.0\Lista.exe
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\bin\Debug\net11.0\Lista.deps.json
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\bin\Debug\net11.0\Lista.runtimeconfig.json
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\bin\Debug\net11.0\Lista.runtimeconfig.dev.json
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\bin\Debug\net11.0\Lista.dll
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\bin\Debug\net11.0\Lista.pdb
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\obj\Debug\net11.0\Lista.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\obj\Debug\net11.0\Lista.AssemblyInfoInputs.cache
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\obj\Debug\net11.0\Lista.AssemblyInfo.cs
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\obj\Debug\net11.0\Lista.csproj.CoreCompileInputs.cache
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\obj\Debug\net11.0\Lista.sourcelink.json
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\obj\Debug\net11.0\Lista.dll
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\obj\Debug\net11.0\refint\Lista.dll
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\obj\Debug\net11.0\Lista.pdb
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\obj\Debug\net11.0\Lista.genruntimeconfig.cache
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\obj\Debug\net11.0\ref\Lista.dll
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\obj\Debug\net11.0\Lista.csproj.Up2Date
