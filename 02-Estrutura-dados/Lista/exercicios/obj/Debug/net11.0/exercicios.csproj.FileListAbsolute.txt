@@ -1,0 +1,17 @@
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\exercicios\bin\Debug\net11.0\exercicios.exe
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\exercicios\bin\Debug\net11.0\exercicios.deps.json
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\exercicios\bin\Debug\net11.0\exercicios.runtimeconfig.json
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\exercicios\bin\Debug\net11.0\exercicios.runtimeconfig.dev.json
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\exercicios\bin\Debug\net11.0\exercicios.dll
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\exercicios\bin\Debug\net11.0\exercicios.pdb
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\exercicios\obj\Debug\net11.0\exercicios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\exercicios\obj\Debug\net11.0\exercicios.AssemblyInfoInputs.cache
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\exercicios\obj\Debug\net11.0\exercicios.AssemblyInfo.cs
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\exercicios\obj\Debug\net11.0\exercicios.csproj.CoreCompileInputs.cache
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\exercicios\obj\Debug\net11.0\exercicios.sourcelink.json
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\exercicios\obj\Debug\net11.0\exercicios.dll
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\exercicios\obj\Debug\net11.0\refint\exercicios.dll
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\exercicios\obj\Debug\net11.0\exercicios.pdb
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\exercicios\obj\Debug\net11.0\exercicios.genruntimeconfig.cache
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\exercicios\obj\Debug\net11.0\ref\exercicios.dll
+C:\Users\pinto\OneDrive\Documentos\JORNADA-BACK-END\01-Fundamentos\02-Estrutura-dados\Lista\exercicios\obj\Debug\net11.0\exercicios.csproj.Up2Date
